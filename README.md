@@ -1,6 +1,16 @@
 # 💫 About Me:
  🔭 I’m currently working on Java and Spring Boot projects<br><br>👯 I’m looking to collaborate on Java, Backend Development, and AI/ML projects<br><br>🤝 I’m looking for help with improving my problem-solving skills and learning industry-level development practices<br><br>🌱 I’m currently learning Spring Boot, REST APIs, SQL, and Data Structures & Algorithms<br><br>💬 Ask me about Java, OOP, SQL, Spring Boot, and Machine Learning<br><br>⚡ Fun fact: I love turning ideas into real-world applications and enjoy learning new technologies!<br>
 
+ 
+## 📄 My Resume
+
+[![View Resume](https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader)](NancySingh.pdf)
+
+**Nancy Singh**
+B.Tech Computer Science Engineering | CGPA: 8.45
+Java Backend Developer | Spring Boot | MySQL
+
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/nancy-singh-7966b8258) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Nancy singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivi22701998@gmail.com) 
